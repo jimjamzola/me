@@ -765,3 +765,14 @@ html, body {
     object-fit:contain;
   }
 }
+
+/* ===== GitHub repos page ===== */
+.repo-intro{ color:var(--muted); margin:0; }
+.repo-entry{
+  padding:18px 0;
+  border-top:1px solid rgba(255,255,255,0.04);
+}
+.repo-entry:first-child{ border-top:none; }
+.repo-name{ font-size:16px; font-weight:600; margin-bottom:6px; }
+.repo-desc{ font-size:14px; margin-bottom:4px; }
+.repo-meta{ font-size:13px; color:var(--muted); }
