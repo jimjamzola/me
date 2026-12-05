@@ -738,21 +738,30 @@ html, body {
 /* ===== Uniform publication thumbnails =====
    Every figure sits in the same white frame and is scaled to fit,
    never cropped, on desktop and on phones. */
+.pub-entry{
+  grid-template-columns: 1fr 440px;
+}
 .pub-figure img,
 .pub-entry .pub-figure img{
-  width:300px;
+  width:440px;
   max-width:100%;
-  height:190px;
+  height:270px;
   max-height:none;
   object-fit:contain;
   background:#fff;
-  padding:8px;
+  padding:4px;
+}
+@media (max-width:1000px){
+  .pub-entry{ grid-template-columns: 1fr 360px; }
+  .pub-figure img,
+  .pub-entry .pub-figure img{ width:360px; height:230px; }
 }
 @media (max-width:880px){
+  .pub-entry{ grid-template-columns: 1fr; }
   .pub-figure img,
   .pub-entry .pub-figure img{
     width:100%;
-    height:220px;
+    height:240px;
     object-fit:contain;
   }
 }
