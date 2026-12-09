@@ -784,7 +784,7 @@ html, body {
     --surface:#ffffff;
     --text:#1b1f24;
     --muted:#5b6470;
-    --accent:#c43d32;
+    --accent:#1f5fb8;
     --border:#e3e6ea;
     --soft:#f4f5f7;
   }
@@ -821,5 +821,5 @@ html, body {
   }
   a:focus{ outline:2px dashed rgba(0,0,0,0.25); }
   .main-nav a:focus,
-  .main-nav a:hover{ background:rgba(196,61,50,0.06); }
+  .main-nav a:hover{ background:rgba(31,95,184,0.07); }
 }
