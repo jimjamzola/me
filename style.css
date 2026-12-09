@@ -776,3 +776,50 @@ html, body {
 .repo-name{ font-size:16px; font-weight:600; margin-bottom:6px; }
 .repo-desc{ font-size:14px; margin-bottom:4px; }
 .repo-meta{ font-size:13px; color:var(--muted); }
+
+/* ===== Light mode: follows the visitor's system setting ===== */
+@media (prefers-color-scheme: light){
+  :root{
+    --bg:#fbfbfa;
+    --surface:#ffffff;
+    --text:#1b1f24;
+    --muted:#5b6470;
+    --accent:#c43d32;
+    --border:#e3e6ea;
+    --soft:#f4f5f7;
+  }
+  .site-header{
+    background:linear-gradient(180deg,#ffffff,#f5f6f8);
+    border-bottom:1px solid #e6e8eb;
+  }
+  .profile-right{
+    background:linear-gradient(180deg,#ffffff,#f5f6f8);
+    box-shadow:0 8px 24px rgba(20,30,40,0.08);
+  }
+  .profile-photo{
+    border:2px solid #e6e8eb;
+    box-shadow:0 6px 16px rgba(20,30,40,0.12);
+  }
+  .pub-entry,
+  .repo-entry{ border-top:1px solid #e9ebee; }
+  .pub-entry:first-of-type,
+  .repo-entry:first-child{ border-top:none; }
+  .pub-entry + hr{ border-top:1px solid #e9ebee; }
+  .page-footer{ border-top:1px solid #e9ebee; }
+  .pub-figure img,
+  .pub-entry .pub-figure img{
+    border:1px solid #e3e6ea;
+    box-shadow:0 6px 18px rgba(20,30,40,0.08);
+  }
+  .research-image{
+    border:1px solid #e3e6ea;
+    box-shadow:0 8px 24px rgba(20,30,40,0.10);
+  }
+  .course-card{
+    background:linear-gradient(180deg,#ffffff,#f7f8fa);
+    border:1px solid #e3e6ea;
+  }
+  a:focus{ outline:2px dashed rgba(0,0,0,0.25); }
+  .main-nav a:focus,
+  .main-nav a:hover{ background:rgba(196,61,50,0.06); }
+}
