@@ -869,3 +869,10 @@ body.pubs .container{ max-width:1360px; }
   .pub-figure img,
   .pub-entry .pub-figure img{ width:100%; height:auto; max-height:480px; }
 }
+
+/* ===== Thumbnails with a dark-mode rendering ===== */
+.pub-figure picture{ display:block; max-width:100%; }
+@media (prefers-color-scheme: dark){
+  .pub-figure img.has-dark,
+  .pub-entry .pub-figure img.has-dark{ background:#05020a; }
+}
